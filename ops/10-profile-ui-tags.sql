@@ -1,4 +1,4 @@
--- Tags UI Profilarr v2 — filtrer / retrouver les profils dans les listes
+-- Fichier 10 : tags UI Radarr / Sonarr / Films / Series uniquement (pas anime → ops/06)
 
 INSERT INTO tags (name) VALUES ('Radarr');
 INSERT INTO tags (name) VALUES ('Sonarr');

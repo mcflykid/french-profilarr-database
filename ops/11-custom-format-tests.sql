@@ -1,7 +1,4 @@
--- Generated for Profilarr v2 — regression tests (parser UI)
--- French Profilarr Database
--- 424 titres (doublons (cf,title,type) retirés pour Compile PCD)
--- Regenerate: python3 scripts/generate_cf_tests_sql.py
+-- Fichier 11 : tests parser custom formats (optionnel)
 
 INSERT INTO custom_format_tests (custom_format_name, title, type, should_match, description)
 VALUES
